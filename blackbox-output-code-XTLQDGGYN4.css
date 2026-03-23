@@ -1,0 +1,10 @@
+/* Change brand colors */
+:root {
+  --primary-gold: #d4a574;
+  --cream-bg: #f8f1e9;
+}
+
+/* Add your perfume images */
+.perfume-image {
+  background: url('your-perfume.jpg') center/cover;
+}
